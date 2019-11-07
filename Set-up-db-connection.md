@@ -1,4 +1,4 @@
-# Retrieve connection settings from appsettings.json
+## Retrieve connection settings from appsettings.json
 
 This documents how to setup `appsettings.dbConnectionString.json` which houses the database connection string. This string is read by the server to connect to database. This file is added on to `.gitignore` file, meaning it won't be pushed to GitHub and only lives on your computer.
 
