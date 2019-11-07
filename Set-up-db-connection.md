@@ -27,4 +27,5 @@ This documents how to setup `appsettings.dbConnectionString.json` which houses t
 
 To test, start the server and update the browser URL to hit the endpoint `/api/questions`
 
-<img src="https://user-images.githubusercontent.com/9460504/68414061-c547f580-018f-11ea-82c3-cf7d97882a6d.png" width=800px>
+![image](https://user-images.githubusercontent.com/9460504/68415102-e14c9680-0191-11ea-81e9-425e4efb80a1.png)
+
