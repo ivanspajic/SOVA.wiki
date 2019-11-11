@@ -30,8 +30,7 @@ GitHub, GitLab, Bitbucket and others implements Git which is a distributed versi
 Use the GitHub GUI to create a repository and it will guide you through the whole step.
 
 ## Want to collaborate on to an existing project? 👩‍💻
-Clone the project on to your computer using the command `git clone https://link-to-project` using `Git Bash` on Windows. (You can use `git` from Command line or PowerShell only if you set up the environment variables.)
-
+Clone the project on to your computer using the command `git clone https://link-to-project`.
 Get the link to the project using the green button: (You can also "Download ZIP" if that's more convenient)
 
 <img src=https://user-images.githubusercontent.com/9460504/65993242-20037880-e491-11e9-80f2-e749ccbbcf5e.jpg>
@@ -47,11 +46,13 @@ git add .                                (Adds all the changes)
 
 git commit -m '<Commit message>'         (Short message explaining the changes)
 
+git pull origin master                   Make sure you have the latest changes before pushing
+
 git push                                 (will output the correct command to run which pushes to branch)
 ```
 And you're done with command line. 🚀 
 
-Next, go to github.com and open the respective repository and you'll see a yellow message box.
+Next, go to github.com on your browser, open the respective repository and you'll see a yellow message box.
 - Click on "Compare and pull request" where you can describe what your code is supposed to do.
 - Once you create a pull request(PR), ask one of the contributors to do a `Code Review` where s/he can appprove or request changes to your branch. 🥇 
 ![image](https://user-images.githubusercontent.com/9460504/65994323-57732480-e493-11e9-983e-d85f87fa00a8.png)
