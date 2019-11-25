@@ -6,7 +6,7 @@ Click to enlarge images.
 
 ----
 
-#### 1. Add new item to the `1. SOVA` project:
+#### 1. Add new item to the `SOVA` project:
 
 [![image](https://user-images.githubusercontent.com/9460504/68415369-84051500-0192-11ea-9bae-aee82ff3bc57.png)](https://user-images.githubusercontent.com/9460504/68415369-84051500-0192-11ea-9bae-aee82ff3bc57.png)
 
